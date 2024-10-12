@@ -2,12 +2,12 @@
 ### You will need
 * a computer
 * a chromebook (optional but suggested)
-* Knowledge about angular and front end development, or tauri and rust development
+* Knowledge about angular and front-end development, or tauri and rust development
 * Basic Computer Knowledge about Windows, Linux, and macOS
 
 ### Your computer will need
 * NPM
-* [Tauri Prerequesites](https://tauri.app/v1/guides/getting-started/prerequisites)
+* [Tauri Prerequesites](https://v2.tauri.app/start/prerequisites/)
 * Rust
 
 ## Guidelines
